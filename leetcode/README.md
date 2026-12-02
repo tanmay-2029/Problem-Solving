@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1297-maximum-number-of-balloons](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1297-maximum-number-of-balloons) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1756-minimum-deletions-to-make-string-balanced](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1756-minimum-deletions-to-make-string-balanced) |
+| [1797-goal-parser-interpretation](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1797-goal-parser-interpretation) |
 | [1944-truncate-sentence](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1944-truncate-sentence) |
 | [2168-check-if-numbers-are-ascending-in-a-sentence](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2168-check-if-numbers-are-ascending-in-a-sentence) |
 | [2219-maximum-number-of-words-found-in-sentences](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2219-maximum-number-of-words-found-in-sentences) |
