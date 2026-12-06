@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0678-valid-parenthesis-string) |
+| [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4084-maximize-sum-of-squares-of-digits) |
 ## Bracket Sequences
 |  |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1817-calculate-money-in-leetcode-bank](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1817-calculate-money-in-leetcode-bank) |
 | [2083-three-divisors](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2083-three-divisors) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
+| [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2491-smallest-even-multiple](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2491-smallest-even-multiple) |
 | [2556-convert-the-temperature](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2556-convert-the-temperature) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4084-maximize-sum-of-squares-of-digits) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0088-merge-sorted-array) |
+| [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Geometry
 |  |
 | ------- |
