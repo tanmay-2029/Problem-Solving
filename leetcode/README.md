@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0540-single-element-in-a-sorted-array) |
 | [0566-reshape-the-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0566-reshape-the-matrix) |
 | [0909-stone-game](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0909-stone-game) |
+| [1603-running-sum-of-1d-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [1646-kth-missing-positive-number](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1646-kth-missing-positive-number) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1878-check-if-array-is-sorted-and-rotated) |
 | [1944-truncate-sentence](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1944-truncate-sentence) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
+| [1603-running-sum-of-1d-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [3731-sum-of-variable-length-subarrays](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/3731-sum-of-variable-length-subarrays) |
 ## Hash Table
 |  |
