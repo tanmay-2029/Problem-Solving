@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1791-richest-customer-wealth](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1791-richest-customer-wealth) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1878-check-if-array-is-sorted-and-rotated) |
 | [1944-truncate-sentence](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1944-truncate-sentence) |
+| [2058-concatenation-of-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2058-concatenation-of-array) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 | [2219-maximum-number-of-words-found-in-sentences](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2219-maximum-number-of-words-found-in-sentences) |
 | [2342-minimum-average-difference](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2342-minimum-average-difference) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0054-spiral-matrix) |
 | [0566-reshape-the-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0566-reshape-the-matrix) |
+| [2058-concatenation-of-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2058-concatenation-of-array) |
 ## Number Theory
 |  |
 | ------- |
