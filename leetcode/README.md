@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2106-find-greatest-common-divisor-of-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 | [2219-maximum-number-of-words-found-in-sentences](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2219-maximum-number-of-words-found-in-sentences) |
 | [2342-minimum-average-difference](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2342-minimum-average-difference) |
+| [2388-replace-elements-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2388-replace-elements-in-an-array) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2503-longest-subarray-with-maximum-bitwise-and) |
 | [3731-sum-of-variable-length-subarrays](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/3731-sum-of-variable-length-subarrays) |
 | [4008-restore-finishing-order](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4008-restore-finishing-order) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0242-valid-anagram) |
 | [1297-maximum-number-of-balloons](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1297-maximum-number-of-balloons) |
+| [2388-replace-elements-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2388-replace-elements-in-an-array) |
 | [4008-restore-finishing-order](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4008-restore-finishing-order) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4080-smallest-missing-multiple-of-k) |
 | [4087-maximum-substrings-with-distinct-start](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4087-maximum-substrings-with-distinct-start) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0054-spiral-matrix) |
 | [0566-reshape-the-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0566-reshape-the-matrix) |
 | [2058-concatenation-of-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2058-concatenation-of-array) |
+| [2388-replace-elements-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2388-replace-elements-in-an-array) |
 ## Number Theory
 |  |
 | ------- |
