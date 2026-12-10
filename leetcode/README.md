@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0054-spiral-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0054-spiral-matrix) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0242-valid-anagram) |
 | [1297-maximum-number-of-balloons](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1297-maximum-number-of-balloons) |
