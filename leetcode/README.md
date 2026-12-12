@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0008-string-to-integer-atoi) |
+| [0013-roman-to-integer](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0038-count-and-say) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0242-valid-anagram) |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0062-unique-paths) |
 | [0866-rectangle-overlap](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0866-rectangle-overlap) |
 | [0909-stone-game](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0909-stone-game) |
