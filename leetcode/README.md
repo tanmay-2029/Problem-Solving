@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0228-summary-ranges](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0228-summary-ranges) |
 | [0540-single-element-in-a-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0540-single-element-in-a-sorted-array) |
 | [0566-reshape-the-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0566-reshape-the-matrix) |
+| [0628-maximum-product-of-three-numbers](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
 | [0909-stone-game](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0909-stone-game) |
 | [1603-running-sum-of-1d-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [1646-kth-missing-positive-number](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1646-kth-missing-positive-number) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0062-unique-paths) |
+| [0628-maximum-product-of-three-numbers](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
 | [0866-rectangle-overlap](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0866-rectangle-overlap) |
 | [0909-stone-game](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0909-stone-game) |
 | [1070-convert-to-base-2](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1070-convert-to-base-2) |
@@ -173,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0242-valid-anagram) |
+| [0628-maximum-product-of-three-numbers](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Geometry
