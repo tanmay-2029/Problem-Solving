@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0540-single-element-in-a-sorted-array) |
 | [0566-reshape-the-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0566-reshape-the-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
+| [0878-shifting-letters](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0878-shifting-letters) |
 | [0909-stone-game](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0909-stone-game) |
 | [1603-running-sum-of-1d-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [1646-kth-missing-positive-number](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1646-kth-missing-positive-number) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0344-reverse-string) |
 | [0678-valid-parenthesis-string](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0678-valid-parenthesis-string) |
 | [0851-goat-latin](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0851-goat-latin) |
+| [0878-shifting-letters](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0878-shifting-letters) |
 | [1250-longest-common-subsequence](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1250-longest-common-subsequence) |
 | [1297-maximum-number-of-balloons](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1297-maximum-number-of-balloons) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1737-maximum-nesting-depth-of-the-parentheses) |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
+| [0878-shifting-letters](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0878-shifting-letters) |
 | [1603-running-sum-of-1d-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [2342-minimum-average-difference](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2342-minimum-average-difference) |
 | [3731-sum-of-variable-length-subarrays](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/3731-sum-of-variable-length-subarrays) |
