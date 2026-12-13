@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1756-minimum-deletions-to-make-string-balanced](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1756-minimum-deletions-to-make-string-balanced) |
 | [1797-goal-parser-interpretation](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1797-goal-parser-interpretation) |
 | [1944-truncate-sentence](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1944-truncate-sentence) |
+| [1954-replace-all-digits-with-characters](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1954-replace-all-digits-with-characters) |
 | [2168-check-if-numbers-are-ascending-in-a-sentence](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2168-check-if-numbers-are-ascending-in-a-sentence) |
 | [2219-maximum-number-of-words-found-in-sentences](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2219-maximum-number-of-words-found-in-sentences) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2243-check-if-all-as-appears-before-all-bs) |
