@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0058-length-of-last-word) |
 | [0205-isomorphic-strings](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0344-reverse-string) |
 | [0678-valid-parenthesis-string](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0678-valid-parenthesis-string) |
 | [0851-goat-latin](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0851-goat-latin) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0290-word-pattern) |
 | [1297-maximum-number-of-balloons](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1297-maximum-number-of-balloons) |
 | [2388-replace-elements-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2388-replace-elements-in-an-array) |
 | [4008-restore-finishing-order](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4008-restore-finishing-order) |
