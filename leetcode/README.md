@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0540-single-element-in-a-sorted-array) |
 | [0566-reshape-the-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0566-reshape-the-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
+| [0643-maximum-average-subarray-i](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0643-maximum-average-subarray-i) |
 | [0878-shifting-letters](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0878-shifting-letters) |
 | [0909-stone-game](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0909-stone-game) |
 | [0926-find-and-replace-pattern](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0926-find-and-replace-pattern) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
+| [0643-maximum-average-subarray-i](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0643-maximum-average-subarray-i) |
 ## Prefix Sum
 |  |
 | ------- |
