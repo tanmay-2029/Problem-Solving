@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0088-merge-sorted-array) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
