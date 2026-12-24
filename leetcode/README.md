@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0062-unique-paths) |
+| [0319-bulb-switcher](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
 | [0866-rectangle-overlap](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0866-rectangle-overlap) |
 | [0909-stone-game](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0909-stone-game) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0319-bulb-switcher) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2503-longest-subarray-with-maximum-bitwise-and) |
 ## Sorting
 |  |
