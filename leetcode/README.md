@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4008-restore-finishing-order](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4008-restore-finishing-order) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4080-smallest-missing-multiple-of-k) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4212-toggle-light-bulbs](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4212-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4008-restore-finishing-order](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4008-restore-finishing-order) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4080-smallest-missing-multiple-of-k) |
 | [4087-maximum-substrings-with-distinct-start](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4087-maximum-substrings-with-distinct-start) |
+| [4212-toggle-light-bulbs](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4212-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1019-squares-of-a-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1019-squares-of-a-sorted-array) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4212-toggle-light-bulbs](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4212-toggle-light-bulbs) |
 ## Geometry
 |  |
 | ------- |
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0566-reshape-the-matrix) |
 | [2058-concatenation-of-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2058-concatenation-of-array) |
 | [2388-replace-elements-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2388-replace-elements-in-an-array) |
+| [4212-toggle-light-bulbs](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4212-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
