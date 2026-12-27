@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2219-maximum-number-of-words-found-in-sentences](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2219-maximum-number-of-words-found-in-sentences) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2243-check-if-all-as-appears-before-all-bs) |
 | [4087-maximum-substrings-with-distinct-start](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4087-maximum-substrings-with-distinct-start) |
+| [4275-traffic-signal-color](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2556-convert-the-temperature](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2556-convert-the-temperature) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4084-maximize-sum-of-squares-of-digits) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4275-traffic-signal-color](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2058-concatenation-of-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2058-concatenation-of-array) |
 | [2388-replace-elements-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2388-replace-elements-in-an-array) |
 | [4212-toggle-light-bulbs](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
