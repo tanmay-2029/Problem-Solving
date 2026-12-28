@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4080-smallest-missing-multiple-of-k](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4080-smallest-missing-multiple-of-k) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4212-toggle-light-bulbs](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4212-toggle-light-bulbs) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4330-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1603-running-sum-of-1d-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [2342-minimum-average-difference](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2342-minimum-average-difference) |
 | [3731-sum-of-variable-length-subarrays](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/3731-sum-of-variable-length-subarrays) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4330-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
