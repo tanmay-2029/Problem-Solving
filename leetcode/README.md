@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0228-summary-ranges) |
 | [0540-single-element-in-a-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0540-single-element-in-a-sorted-array) |
+| [0560-subarray-sum-equals-k](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0566-reshape-the-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0643-maximum-average-subarray-i) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [0878-shifting-letters](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0878-shifting-letters) |
 | [1603-running-sum-of-1d-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [2342-minimum-average-difference](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2342-minimum-average-difference) |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0290-word-pattern) |
+| [0560-subarray-sum-equals-k](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [0926-find-and-replace-pattern](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0926-find-and-replace-pattern) |
 | [1297-maximum-number-of-balloons](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1297-maximum-number-of-balloons) |
 | [2388-replace-elements-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2388-replace-elements-in-an-array) |
