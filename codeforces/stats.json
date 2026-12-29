@@ -2,7 +2,7 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 3,
+    "newbie": 4,
     "shas": {
       "1899_A - Game with Integers": {
         "category": "newbie",
@@ -13,11 +13,15 @@
         "rating": "Unrated"
       },
       "2301_A - Deletion Game": {
+        "category": "newbie",
+        "rating": "Unrated"
+      },
+      "2301_B - Eating Contest": {
         "rating": "Unrated",
         "category": "newbie"
       }
     },
-    "solved": 3,
+    "solved": 4,
     "specialist": 0
   }
 }
