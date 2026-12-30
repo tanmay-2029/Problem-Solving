@@ -21,10 +21,7 @@ class Solution {
             }
         }
         sort(v.begin(),v.end());
-        for (int i=0;i<v.size();i++) {
-            int hmm=abs(v[i][0]);
-            v[i].emplace_back(hmm);
-        }    
+        for (int i=0;i<v.size();i++) v[i].emplace_back(abs(v[i][0]));
         return v;
     }
 };
