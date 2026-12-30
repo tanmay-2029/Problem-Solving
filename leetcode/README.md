@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2058-concatenation-of-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2058-concatenation-of-array) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
+| [2190-count-common-words-with-one-occurrence](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2190-count-common-words-with-one-occurrence) |
 | [2219-maximum-number-of-words-found-in-sentences](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2219-maximum-number-of-words-found-in-sentences) |
 | [2342-minimum-average-difference](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2342-minimum-average-difference) |
 | [2388-replace-elements-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2388-replace-elements-in-an-array) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1954-replace-all-digits-with-characters](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1954-replace-all-digits-with-characters) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
 | [2168-check-if-numbers-are-ascending-in-a-sentence](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2168-check-if-numbers-are-ascending-in-a-sentence) |
+| [2190-count-common-words-with-one-occurrence](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2190-count-common-words-with-one-occurrence) |
 | [2219-maximum-number-of-words-found-in-sentences](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2219-maximum-number-of-words-found-in-sentences) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2243-check-if-all-as-appears-before-all-bs) |
 | [4087-maximum-substrings-with-distinct-start](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4087-maximum-substrings-with-distinct-start) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0926-find-and-replace-pattern](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0926-find-and-replace-pattern) |
 | [1297-maximum-number-of-balloons](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1297-maximum-number-of-balloons) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
+| [2190-count-common-words-with-one-occurrence](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2190-count-common-words-with-one-occurrence) |
 | [2388-replace-elements-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2388-replace-elements-in-an-array) |
 | [4008-restore-finishing-order](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4008-restore-finishing-order) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4080-smallest-missing-multiple-of-k) |
@@ -179,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0169-majority-element) |
 | [1297-maximum-number-of-balloons](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1297-maximum-number-of-balloons) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
+| [2190-count-common-words-with-one-occurrence](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2190-count-common-words-with-one-occurrence) |
 ## Math
 |  |
 | ------- |
