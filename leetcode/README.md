@@ -336,4 +336,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0014-longest-common-prefix) |
+## Graph Theory
+|  |
+| ------- |
+| [1916-find-center-of-star-graph](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1916-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
