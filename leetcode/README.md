@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2491-smallest-even-multiple](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2491-smallest-even-multiple) |
 | [2556-convert-the-temperature](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2556-convert-the-temperature) |
+| [3600-find-the-k-th-character-in-string-game-i](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/3600-find-the-k-th-character-in-string-game-i) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4084-maximize-sum-of-squares-of-digits) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4275-traffic-signal-color](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4275-traffic-signal-color) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0136-single-number) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2503-longest-subarray-with-maximum-bitwise-and) |
+| [3600-find-the-k-th-character-in-string-game-i](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/3600-find-the-k-th-character-in-string-game-i) |
 ## Brainteaser
 |  |
 | ------- |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0143-reorder-list) |
+| [3600-find-the-k-th-character-in-string-game-i](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/3600-find-the-k-th-character-in-string-game-i) |
 ## Minimax
 |  |
 | ------- |
@@ -274,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0566-reshape-the-matrix) |
 | [2058-concatenation-of-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2058-concatenation-of-array) |
 | [2388-replace-elements-in-an-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2388-replace-elements-in-an-array) |
+| [3600-find-the-k-th-character-in-string-game-i](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/3600-find-the-k-th-character-in-string-game-i) |
 | [4212-toggle-light-bulbs](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4212-toggle-light-bulbs) |
 | [4275-traffic-signal-color](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Number Theory
