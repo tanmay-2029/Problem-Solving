@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0908-middle-of-the-linked-list](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0908-middle-of-the-linked-list) |
 | [1019-squares-of-a-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1019-squares-of-a-sorted-array) |
 ## Array
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0228-summary-ranges) |
 | [0349-intersection-of-two-arrays](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0566-reshape-the-matrix) |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0540-single-element-in-a-sorted-array) |
 | [0792-binary-search](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0792-binary-search) |
 | [1646-kth-missing-positive-number](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1646-kth-missing-positive-number) |
@@ -170,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [0926-find-and-replace-pattern](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0926-find-and-replace-pattern) |
 | [1297-maximum-number-of-balloons](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1297-maximum-number-of-balloons) |
@@ -227,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
 | [1019-squares-of-a-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1019-squares-of-a-sorted-array) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
