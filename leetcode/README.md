@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0540-single-element-in-a-sorted-array) |
@@ -340,4 +341,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1916-find-center-of-star-graph](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/1916-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/tanmay-2029/Problem-Solving/tree/master/LeetCode/0278-first-bad-version) |
 <!---LeetCode Topics End-->
